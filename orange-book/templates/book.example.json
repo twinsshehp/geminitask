@@ -1,0 +1,41 @@
+{
+  "slug": "topic-slug",
+  "title": "主标题：用一句直击痛点的人话点破主题",
+  "subtitle": "副标题：从十分钟上手到拆穿黑盒、算清反直觉暗账的一手实战指南",
+  "author": "Orange Book Forge",
+  "version": "v261208",
+  "language": "zh-CN",
+  "domain_lens": "Tech/Tool | Industry/Market | Science/Mechanism | Craft/SOP | Strategy/Playbook | History/Biography",
+  "chapters": [
+    {
+      "id": "ch-00-prologue",
+      "part": "序章 · 替你做掉选择题",
+      "title": "序章：你真正要解决的是什么，以及哪三类人现在就该关掉本书",
+      "file": "chapters/00-prologue.md"
+    },
+    {
+      "id": "ch-01-first-win",
+      "part": "Part 1 · 进门",
+      "title": "第 1 章：十分钟干成第一件活与安全边界体检",
+      "file": "chapters/01-first-win.md"
+    },
+    {
+      "id": "ch-02-core-ledger",
+      "part": "Part 2 · 主线",
+      "title": "第 2 章：拆开黑盒主线与那笔反直觉的账",
+      "file": "chapters/02-core-ledger.md"
+    },
+    {
+      "id": "ch-03-boundaries",
+      "part": "Part 3 · 地基与边界",
+      "title": "第 3 章：冲突裁决、极端边界与历史翻车考古",
+      "file": "chapters/03-boundaries.md"
+    },
+    {
+      "id": "ch-04-epilogue",
+      "part": "Part 4 · 收束",
+      "title": "终章：它到底在赌什么，代价是什么",
+      "file": "chapters/04-epilogue.md"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "F01",
+    "value": "9",
+    "unit": "%",
+    "basis": "开启程序化工具编排模式后，单次标准任务相比直接工具调用增加的固定系统提示与胶水代码开销占比",
+    "scope": "50 轮标准文件检索与重构基准任务均值",
+    "source": "一手基准实测日志 benchmark/run-2026-12.jsonl",
+    "snapshot_date": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "F02",
+    "value": "68",
+    "unit": "%",
+    "basis": "连续执行 12 步工具调用后，历史工具返回原始日志在总上下文窗口中所占用的 Token 比例",
+    "scope": "128K 上下文窗口标准配置，未开启摘要折叠",
+    "source": "会话 Token 追踪快照 trace-12steps.json",
+    "snapshot_date": "2026-12-08",
+    "verified": true
+  }
+]
